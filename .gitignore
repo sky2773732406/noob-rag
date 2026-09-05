@@ -1,0 +1,22 @@
+# 虚拟环境
+rag-summer/
+__pycache__/
+*.pyc
+
+# 密钥（API Key 绝不允许进 git）
+.env
+
+# 原始数据与中间产物（竞赛数据不提交）
+data/raw/
+data/processed/
+data/processed/chunks_split/
+
+# 本地模型（可从 ModelScope 重新下载，不进仓库）
+models/
+
+# IDE
+.idea/
+.vscode/
+
+# AI 助手工作目录
+.reasonix/

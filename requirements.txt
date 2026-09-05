@@ -1,0 +1,28 @@
+langchain==0.3.28
+langchain-core==0.3.83
+langchain-community==0.3.31
+langchain-openai==0.3.35
+langchain-ollama==0.3.10
+langchain-text-splitters==0.3.11
+langchain-chroma==0.2.6
+chromadb==1.5.9
+openai==2.36.0
+streamlit==1.57.0
+pypdf==6.12.2
+python-docx==1.1.2
+sentence-transformers==3.4.1
+modelscope>=1.5.0
+# 检索相关：FAISS 用 CPU 版即可（IndexFlatIP 不依赖 GPU）；jieba/rank-bm25 是 BM25 检索依赖
+faiss-cpu>=1.7.4
+jieba>=0.42.1
+rank-bm25>=0.2.2
+# ⚠️ PyTorch 需要手动装 CUDA 版（PyPI 默认 CPU 版）：
+#    pip install torch==2.6.0+cu124 --index-url https://download.pytorch.org/whl/cu124
+#    torch 必须 >= 2.1（sentence-transformers 3.x 要求），且 >= 2.6（transformers 安全要求 CVE-2025-32434）
+#    若驱动太旧不支持 cu124，改用 cu118：pip install torch==2.6.0+cu118 --index-url https://download.pytorch.org/whl/cu118
+python-dotenv==1.1.0
+pandas==2.3.3
+numpy==1.26.4
+matplotlib==3.7.0
+plotly==5.9.0
+tiktoken==0.13.0
